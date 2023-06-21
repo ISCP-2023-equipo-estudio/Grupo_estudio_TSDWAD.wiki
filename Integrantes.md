@@ -8,4 +8,4 @@ Los ntegrantes del grupo son:
 • [florcastelucci97@gmail.com](mailto:florcastelucci97@gmail.com) Florencia Castelucci https://github.com/FlorCastelucci
 • [alfredbuchon@gmail.com](mailto:alfredbuchon@gmail.com) Alfredo Buchon https://github.com/AlfredBuchon
 • [emiliano1191@gmail.com](mailto:emiliano1191@gmail.com) Jose Emiliano Arce https://github.com/emiliano1191
-• [valenballada12@gmail.com](mailto:valenballada12@gmail.com) Valentina Balladareshttps://github.com/valenblls18
+• [valenballada12@gmail.com](mailto:valenballada12@gmail.com) Valentina Balladareshttps ://github.com/valenblls18
